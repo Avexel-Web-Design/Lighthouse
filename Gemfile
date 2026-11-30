@@ -41,7 +41,7 @@ gem "image_processing", "~> 2.2"
 gem "ruby-vips", "~> 2.0", require: false
 
 # JSON 3.x requires Rails >= 8.1.4 (ActiveSupport::JSON.decode keyword-args fix).
-gem "json", "~> 3.1"
+gem "json", "~> 3.2"
 
 # Environment variables
 gem "dotenv-rails", groups: [ :development, :test ]
